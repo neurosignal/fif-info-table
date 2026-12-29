@@ -14,4 +14,4 @@ birthday) are not written.
 from .core import COLUMNS, dig_metrics, fif_info, fif_info_table
 
 __all__ = ["COLUMNS", "dig_metrics", "fif_info", "fif_info_table"]
-__version__ = "0.1.0"
+__version__ = "0.1.1"

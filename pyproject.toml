@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "fif-info-table"
-version = "0.1.0"
+version = "0.1.1"
 description = "Summarise MEG FIF file headers and quality indicators to a CSV"
 readme = "README.md"
 requires-python = ">=3.10"
