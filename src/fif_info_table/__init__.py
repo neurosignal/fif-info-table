@@ -1,3 +1,11 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Created on Tue Dec 29 17:53:55 2026
+
+@author: neurosign
+"""
+
 """Summarise MEG FIF files (header information and quality indicators) to CSV.
 
 Public API::

@@ -1,3 +1,11 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Created on Tue Dec 29 17:33:55 2026
+
+@author: neurosign
+"""
+
 """Core logic for summarising MEG FIF files to a table.
 
 One row per file. A file that cannot be read gets its message in 'error' and

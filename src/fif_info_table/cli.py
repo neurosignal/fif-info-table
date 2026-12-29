@@ -1,3 +1,11 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Created on Tue Dec 29 18:13:55 2026
+
+@author: neurosign
+"""
+
 """Command-line entry point for fif-info-table."""
 
 import argparse
