@@ -25,6 +25,7 @@ dependencies = [
 
 [project.urls]
 Homepage = "https://github.com/neurosignal/fif-info-table"
+Source = "https://github.com/neurosignal/fif-info-table"
 Issues = "https://github.com/neurosignal/fif-info-table/issues"
 
 [project.scripts]
@@ -32,3 +33,10 @@ fif-info-table = "fif_info_table.cli:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/fif_info_table"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
