@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fif-info-table"
+version = "0.1.0"
+description = "Summarise MEG FIF file headers and quality indicators to a CSV"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Amit Jaiswal" }]
+keywords = ["MEG", "FIF", "MNE", "neuroimaging", "quality-control"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = [
+    "numpy>=1.23",
+    "mne>=1.6",
+]
+
+[project.urls]
+Homepage = "https://github.com/neurosignal/fif-info-table"
+Issues = "https://github.com/neurosignal/fif-info-table/issues"
+
+[project.scripts]
+fif-info-table = "fif_info_table.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fif_info_table"]
